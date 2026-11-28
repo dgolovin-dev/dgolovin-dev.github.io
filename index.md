@@ -28,6 +28,7 @@ server-side work, and also have solid client-side (Unity, C#) experience.
 
 ## Publications
 
+- 2026-11-28 — Source code & article — [A distributed, reentrant lock for Node.js](https://github.com/dgolovin-dev/drlock/blob/main/docs/article-part-1.md)
 - 2024-06-30 — Source code & article — [Air quality control (Arduino Nano, DHT-22, MH-Z19B)](https://github.com/dgolovin-dev/air-quality-control)
 - 2023-05-02 — Source code — [Proposal on JS events](https://github.com/dgolovin-dev/eventemitter3-typedevent)
 - 2022-11-04 — Source code — [Solitaire — Phaser + Cordova (Web, Android, iOS)](https://github.com/dgolovin-dev/cordova-phaser-solitaire)
